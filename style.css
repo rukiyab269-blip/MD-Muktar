@@ -1,0 +1,365 @@
+/* ===========================
+   MUSTAKIM PORTFOLIO V2.0
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    
+    background: linear-gradient(-45deg,
+            #000000,
+            #181818,
+            #2d1a00,
+            #000000);
+    
+    background-size: 400% 400%;
+    animation: bgMove 12s ease infinite;
+}
+
+/* Animated Background */
+
+@keyframes bgMove {
+    
+    0% {
+        background-position: 0% 50%;
+    }
+    
+    50% {
+        background-position: 100% 50%;
+    }
+    
+    100% {
+        background-position: 0% 50%;
+    }
+    
+}
+
+/* Floating Light */
+
+body::before {
+    
+    content: "";
+    position: absolute;
+    
+    width: 350px;
+    height: 350px;
+    
+    background: #ffd700;
+    
+    filter: blur(170px);
+    
+    top: -120px;
+    left: -120px;
+    
+    opacity: .25;
+    
+    animation: floatLight 8s infinite alternate;
+    
+}
+
+body::after {
+    
+    content: "";
+    position: absolute;
+    
+    width: 300px;
+    height: 300px;
+    
+    background: #ff9900;
+    
+    filter: blur(160px);
+    
+    bottom: -120px;
+    right: -120px;
+    
+    opacity: .20;
+    
+    animation: floatLight 10s infinite alternate-reverse;
+    
+}
+
+@keyframes floatLight {
+    
+    from {
+        transform: translateY(0px);
+    }
+    
+    to {
+        transform: translateY(80px);
+    }
+    
+}/* ===========================
+   PREMIUM GLASS CARD
+=========================== */
+
+.card {
+    position: relative;
+    width: 90%;
+    max-width: 420px;
+    
+    padding: 45px 30px;
+    
+    border-radius: 28px;
+    
+    background: rgba(255, 255, 255, 0.08);
+    
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    
+    border: 1px solid rgba(255, 215, 0, .25);
+    
+    box-shadow:
+        0 0 20px rgba(255, 215, 0, .15),
+        0 0 60px rgba(255, 215, 0, .08);
+    
+    text-align: center;
+    
+    animation: cardShow 1s ease;
+}
+
+@keyframes cardShow {
+    
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    
+}
+
+/* Profile Icon */
+
+.profile-circle {
+    
+    width: 120px;
+    height: 120px;
+    
+    margin: auto;
+    
+    border-radius: 50%;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    background: linear-gradient(135deg, #ffd700, #ff9900);
+    
+    font-size: 50px;
+    color: #111;
+    
+    box-shadow:
+        0 0 25px rgba(255, 215, 0, .7);
+    
+    transition: .4s;
+    
+}
+
+.profile-circle:hover {
+    
+    transform: scale(1.08) rotate(5deg);
+    
+    box-shadow:
+        0 0 45px rgba(255, 215, 0, 1);
+    
+}
+
+/* Name */
+
+h1 {
+    
+    margin-top: 25px;
+    
+    font-size: 44px;
+    
+    font-weight: 800;
+    
+    color: #fff;
+    
+    line-height: 1.2;
+    
+    text-shadow:
+        0 0 15px rgba(255, 215, 0, .4);
+    
+}
+
+/* Caption */
+
+.tagline {
+    
+    margin-top: 18px;
+    
+    font-size: 19px;
+    
+    line-height: 1.7;
+    
+    color: #d7d7d7;
+    
+    font-weight: 400;
+    
+}/* ===========================
+   PREMIUM BUTTONS
+=========================== */
+
+.buttons {
+    margin-top: 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    
+    text-decoration: none;
+    
+    padding: 16px;
+    
+    border-radius: 16px;
+    
+    color: #fff;
+    
+    background: rgba(255, 255, 255, .08);
+    
+    border: 1px solid rgba(255, 215, 0, .25);
+    
+    transition: .4s;
+    
+    font-size: 17px;
+    
+    font-weight: 600;
+    
+    letter-spacing: .5px;
+    
+    box-shadow: 0 0 10px rgba(255, 215, 0, .08);
+}
+
+.btn i {
+    
+    font-size: 20px;
+    
+}
+
+/* Hover */
+
+.btn:hover {
+    
+    transform: translateY(-6px) scale(1.03);
+    
+    background: linear-gradient(135deg, #FFD700, #FF9900);
+    
+    color: #111;
+    
+    box-shadow:
+    
+        0 0 20px rgba(255, 215, 0, .7),
+        0 0 50px rgba(255, 215, 0, .35);
+    
+}
+
+/* Click */
+
+.btn:active {
+    
+    transform: scale(.96);
+    
+}
+
+/* Footer */
+
+footer {
+    
+    margin-top: 35px;
+    
+    font-size: 14px;
+    
+    color: #bfbfbf;
+    
+    letter-spacing: 1px;
+    
+}
+
+/* Responsive */
+
+@media(max-width:480px) {
+    
+    .card {
+        
+        width: 92%;
+        
+        padding: 35px 20px;
+        
+    }
+    
+    .profile-circle {
+        
+        width: 100px;
+        height: 100px;
+        
+        font-size: 42px;
+        
+    }
+    
+    h1 {
+        
+        font-size: 34px;
+        
+    }
+    
+    .tagline {
+        
+        font-size: 16px;
+        
+        line-height: 28px;
+        
+    }
+    
+    .btn {
+        
+        font-size: 16px;
+        
+        padding: 15px;
+        
+    }
+    
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+    
+    width: 8px;
+    
+}
+
+::-webkit-scrollbar-thumb {
+    
+    background: #FFD700;
+    
+    border-radius: 20px;
+    
+}
+
+::-webkit-scrollbar-track {
+    
+    background: #111;
+    
+}
